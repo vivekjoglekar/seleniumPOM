@@ -1,0 +1,127 @@
+2026-04-09 22:42:18 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-09 22:42:24 [main] INFO  LoginTest - Browser launched and URL opened
+2026-04-09 22:42:24 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-09 22:42:24 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-09 22:42:24 [main] INFO  LoginTest - Waiting for username field
+2026-04-09 22:42:25 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-09 22:42:25 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-09 22:42:25 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-09 22:42:26 [main] INFO  LoginTest - Waiting for page title
+2026-04-09 22:42:26 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-09 22:42:26 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-09 22:42:26 [main] INFO  LoginTest - Step 8: Login test case ended
+2026-04-09 22:42:26 [main] INFO  LoginTest - ========== Test Execution Finished ==========
+2026-04-09 22:42:26 [main] INFO  LoginTest - Browser closed successfully
+2026-04-12 23:24:11 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-12 23:24:18 [main] INFO  LoginTest - Browser launched and URL opened
+2026-04-12 23:24:18 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-12 23:24:18 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-12 23:24:18 [main] INFO  LoginTest - Waiting for username field
+2026-04-12 23:24:18 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-12 23:24:18 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-12 23:24:19 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-12 23:24:20 [main] INFO  LoginTest - Waiting for page title
+2026-04-12 23:24:20 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-12 23:24:20 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-12 23:24:20 [main] INFO  LoginTest - Step 8: Login test case ended
+2026-04-12 23:24:20 [main] INFO  LoginTest - ========== Test Execution Finished ==========
+2026-04-12 23:24:20 [main] INFO  LoginTest - Browser closed successfully
+2026-04-13 08:14:36 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-13 08:14:40 [main] INFO  LoginTest - Browser launched and URL opened
+2026-04-13 08:14:40 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-13 08:14:40 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-13 08:14:40 [main] INFO  LoginTest - Waiting for username field
+2026-04-13 08:14:43 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-13 08:14:43 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-13 08:14:43 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-13 08:14:45 [main] INFO  LoginTest - Waiting for page title
+2026-04-13 08:14:45 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-13 08:14:45 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-13 08:14:45 [main] INFO  LoginTest - Step 8: Login test case ended
+2026-04-13 08:14:45 [main] INFO  LoginTest - ========== Test Execution Finished ==========
+2026-04-13 08:14:46 [main] INFO  LoginTest - Browser closed successfully
+2026-04-13 09:03:40 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-13 09:03:40 [main] ERROR LoginTest - Error during setup: Cannot invoke "String.toLowerCase()" because "browserName" is null
+2026-04-17 07:21:09 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 07:21:09 [main] ERROR LoginTest - Error during setup: Cannot invoke "String.toLowerCase()" because "browserName" is null
+2026-04-17 07:30:12 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 07:30:12 [main] ERROR LoginTest - Error during setup: Cannot invoke "String.toLowerCase()" because "browserName" is null
+2026-04-17 07:33:09 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 07:33:19 [main] ERROR LoginTest - Error during setup: Cannot parse null string
+2026-04-17 07:35:09 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 07:35:18 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 07:35:18 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-17 07:35:18 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-17 07:35:18 [main] INFO  LoginTest - Waiting for username field
+2026-04-17 07:35:18 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-17 07:35:18 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-17 07:35:18 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-17 07:35:19 [main] INFO  LoginTest - Waiting for page title
+2026-04-17 07:35:20 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-17 07:35:20 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-17 07:35:20 [main] INFO  LoginTest - Step 8: Login test case ended
+2026-04-17 07:35:20 [main] INFO  LoginTest - ========== Test Execution Finished ==========
+2026-04-17 07:35:20 [main] INFO  LoginTest - Browser closed successfully
+2026-04-17 07:43:41 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 07:43:46 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 07:43:46 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-17 07:43:46 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-17 07:43:46 [main] INFO  LoginTest - Waiting for username field
+2026-04-17 07:43:46 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-17 07:43:46 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-17 07:43:46 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-17 07:43:46 [main] INFO  LoginTest - Waiting for page title
+2026-04-17 07:43:47 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-17 07:43:47 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-17 07:43:47 [main] INFO  LoginTest - Step 8: Login test case ended
+2026-04-17 08:03:52 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:04:30 [main] ERROR LoginTest - Error during setup: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=147.0.7727.56)
+Build info: version: '4.30.0', revision: '509c7f17cc*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.10'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [a01054efb017fbbbd57ee25a0da50b31, maximizeCurrentWindow {}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 147.0.7727.56, chrome: {chromedriverVersion: 147.0.7727.57 (b4f28b5637d0..., userDataDir: C:\Users\Vivek\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61309}, goog:processID: 7468, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61309/devtoo..., se:cdpVersion: 147.0.7727.56, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: a01054efb017fbbbd57ee25a0da50b31
+2026-04-17 08:04:47 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:05:26 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 08:05:26 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-17 08:05:26 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-17 08:05:26 [main] INFO  LoginTest - Waiting for username field
+2026-04-17 08:05:27 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-17 08:05:27 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-17 08:05:28 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-17 08:05:32 [main] INFO  LoginTest - Waiting for page title
+2026-04-17 08:05:32 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-17 08:05:32 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-17 08:05:32 [main] INFO  LoginTest - Step 8: Login test case ended
+2026-04-17 08:07:38 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:07:43 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 08:07:43 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-17 08:07:43 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-17 08:07:43 [main] INFO  LoginTest - Waiting for username field
+2026-04-17 08:07:44 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-17 08:07:44 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-17 08:07:44 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-17 08:07:45 [main] INFO  LoginTest - Waiting for page title
+2026-04-17 08:07:45 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-17 08:07:45 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-17 08:10:04 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:10:12 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 08:10:12 [main] INFO  LoginTest - Login test started
+2026-04-17 08:15:45 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:15:50 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 08:15:50 [main] INFO  LoginTest - Login test started
+2026-04-17 08:16:22 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:16:28 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 08:16:28 [main] INFO  LoginTest - Login test started
+2026-04-17 08:27:13 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-17 08:27:19 [main] INFO  LoginTest - Browser launched successfully
+2026-04-17 08:27:19 [main] INFO  LoginTest - Login test started
+2026-04-22 19:40:37 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-22 19:40:45 [main] INFO  LoginTest - Browser launched successfully
+2026-04-22 19:40:45 [main] INFO  LoginTest - Login test started
+2026-04-22 19:42:57 [main] INFO  LoginTest - ========== Test Execution Started ==========
+2026-04-22 19:43:08 [main] INFO  LoginTest - Browser launched successfully
+2026-04-22 19:43:08 [main] INFO  LoginTest - Login test started

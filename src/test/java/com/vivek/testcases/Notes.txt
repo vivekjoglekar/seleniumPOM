@@ -1,0 +1,14 @@
+ 
+ Logging =  record all the events in the form of text
+ 
+ Log levels All<Trace<Debug<Info<Warn<Error<Fatal<off
+ 
+ Appenders -- here tp generate logs (console/file)
+ Loggers  -- what type of logs generate (All<Trace<Debug<Info<Warn<Error<Fatal<off)
+ 
+ set Apache log4j-API  & apache log4-core  Done
+ log4j-sef4j-imp  done
+ 
+ Step 1 create log4j2.xml [appenders+ loggers]  src/test/resource  Done
+ Step 2 Update BaseTest  super class OR parent class  &  add Logger class object done
+ Step 3 add log Statements inside all the test case Done

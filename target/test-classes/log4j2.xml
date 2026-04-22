@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Configuration status="WARN">
+
+    <!-- ===================== PROPERTIES ===================== -->
+    <Properties>
+        <!-- Log folder -->
+        <Property name="logDir">logs</Property>
+
+        <!-- Log pattern -->
+        <Property name="logPattern">
+            %d{yyyy-MM-dd HH:mm:ss} [%t] %-5level %c{1} - %msg%n
+        </Property>
+    </Properties>
+
+
+    <!-- ===================== APPENDERS ===================== -->
+    <Appenders>
+
+        <!-- Console Logs -->
+        <Console name="ConsoleAppender" target="SYSTEM_OUT">
+            <PatternLayout pattern="${logPattern}" />
+        </Console>
+
+        <!-- File Logs (execution.log) -->
+        <File name="FileAppender" fileName="${logDir}/execution.log" append="true">
+            <PatternLayout pattern="${logPattern}" />
+        </File>
+
+    </Appenders>
+
+
+    <!-- ===================== LOGGERS ===================== -->
+    <Loggers>
+
+        <!-- Your framework logs -->
+        <Logger name="com.vivek" level="DEBUG" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <!-- Selenium logs (optional) -->
+        <Logger name="org.openqa.selenium" level="INFO" additivity="false">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Logger>
+
+        <!-- Root Logger -->
+        <Root level="INFO">
+            <AppenderRef ref="ConsoleAppender"/>
+            <AppenderRef ref="FileAppender"/>
+        </Root>
+
+    </Loggers>
+
+</Configuration>      	 	 	

@@ -1,0 +1,22 @@
+2026-04-09 09:15:06 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-09 09:15:06 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-09 09:15:06 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-09 21:07:22 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-09 21:07:22 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-09 21:07:22 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-09 21:11:36 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-09 21:11:36 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-09 21:11:36 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-09 21:13:42 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-09 21:13:42 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-09 21:13:42 [main] INFO  LoginTest - Waiting for username field
+2026-04-09 21:14:39 [main] INFO  LoginTest - Step 1: Login test case is started
+2026-04-09 21:14:39 [main] INFO  LoginTest - Step 2: Creating LoginPage object
+2026-04-09 21:14:40 [main] INFO  LoginTest - Waiting for username field
+2026-04-09 21:14:40 [main] INFO  LoginTest - Step 3: Entering username
+2026-04-09 21:14:40 [main] INFO  LoginTest - Step 4: Entering password
+2026-04-09 21:14:40 [main] INFO  LoginTest - Step 5: Clicking login button
+2026-04-09 21:14:40 [main] INFO  LoginTest - Waiting for page title
+2026-04-09 21:14:41 [main] INFO  LoginTest - Step 6: Capturing page title
+2026-04-09 21:14:41 [main] INFO  LoginTest - Step 7: Validating title
+2026-04-09 21:14:41 [main] INFO  LoginTest - Step 8: Login test case ended
